@@ -1,0 +1,62 @@
+body{
+	margin: 0;
+	background: #082154;
+}
+.content{
+	width: 100%;
+	max-width: 600px;
+	margin: 100px auto;
+	text-align: center;
+}
+#content-logo{
+	width: 80%;
+}
+#content-name{
+	color: #ffffff;
+	font-size: 40px;
+	font-family: "Courier", serif;
+}
+#content-input, #content-note{
+	border-radius: 10px;
+	font-family: "Arial", serif;
+}
+#content-input{
+	background: #ffffff;
+	margin: auto 10px;
+	padding: 10px;
+}
+#content-input section{
+	width: 70%;
+	margin: 10px auto auto;
+	display: flex;
+	justify-content: center; 
+	gap: 30px;
+}
+#text-input, #text-input:active, #text-input:focus{
+	border: none;
+	border-bottom: 2px solid #5E18A1;
+	flex: 1;
+}
+#text-input:active, #text-input:focus{
+	background-color: lightcyan;
+	outline: 0;
+}
+#check-btn{
+	background: #5E18A1;
+	color: #ffffff;
+	border: none;
+	border-radius: 8px;
+	padding: 7px 14px;
+}
+#content-note{
+	background: #44BFF2;
+	margin: 20px 10px;
+	display: inline-flex;
+	align-items: start;
+	justify-content: center;
+	padding: 10px 30px;
+}
+#result{
+	font-family: "Arial", serif;
+	color: #ffffff;
+}
